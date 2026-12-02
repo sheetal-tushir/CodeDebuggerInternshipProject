@@ -1,0 +1,16 @@
+streamlit
+langchain
+langgraph
+langchain-core
+langchain-groq
+python-dotenv
+streamlit-ace
+streamlit-lottie
+streamlit-option-menu
+plotly
+fpdf2
+reportlab
+requests
+pydantic
+ipython
+psycopg2-binary
